@@ -152,6 +152,8 @@ public class PlayerController : MonoBehaviour
             verticalVelocity = JumpVelocity;
         }
     }
+
+    
     
     private Vector3 GetGroundCastOrigin() //SphereCast 중심점 얻기
     {
