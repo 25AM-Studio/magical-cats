@@ -1,15 +1,8 @@
 using UnityEngine;
 public class TestInteractable : MonoBehaviour, IInteractable
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public void Interact()
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        Debug.Log($"{gameObject.name}: 상호작용 성공", this);
     }
 }

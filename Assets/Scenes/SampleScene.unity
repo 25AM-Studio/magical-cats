@@ -1270,6 +1270,7 @@ GameObject:
   - component: {fileID: 1505798281}
   - component: {fileID: 1505798280}
   - component: {fileID: 1505798279}
+  - component: {fileID: 1505798283}
   m_Layer: 0
   m_Name: TestCube
   m_TagString: Untagged
@@ -1370,6 +1371,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1505798283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1505798278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 027a6f36e7235854d96e426e293d8b2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TestInteractable
 --- !u!1 &1634445187
 GameObject:
   m_ObjectHideFlags: 0
@@ -1694,6 +1707,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df54d4e3d77cae34aba8e592d14f0074, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
+  interactAction: {fileID: -5460598270842715221, guid: 399fe95a9076ee340a78f9aa24b32846, type: 3}
+  playerCamera: {fileID: 0}
+  interactionDistance: 3
 --- !u!1 &2121586174
 GameObject:
   m_ObjectHideFlags: 0
@@ -1706,6 +1722,7 @@ GameObject:
   - component: {fileID: 2121586177}
   - component: {fileID: 2121586176}
   - component: {fileID: 2121586175}
+  - component: {fileID: 2121586179}
   m_Layer: 0
   m_Name: TestSphere
   m_TagString: Untagged
@@ -1806,6 +1823,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2121586179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2121586174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 027a6f36e7235854d96e426e293d8b2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TestInteractable
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

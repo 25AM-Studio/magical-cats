@@ -76,10 +76,10 @@ public class PlayerController : MonoBehaviour
         HandleGravity();
         HandleMove();
         
-        Debug.Log(
-        $"Grounded: {isGrounded}, " +
-        $"Vertical Velocity: {verticalVelocity:F2}"
-        );
+        //Debug.Log(
+        //$"Grounded: {isGrounded}, " +
+        //$"Vertical Velocity: {verticalVelocity:F2}"
+        //);
     }
 
     private void CheckGround()
